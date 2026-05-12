@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&pause=1500&color=22C55E&center=true&vCenter=true&width=435&lines=Hey%2C+I'm+Thomas+%F0%9F%91%8B;" alt="Typing SVG" />
 
-#### **Software & Systems Engineering Intern @ Provix Inc **
+#### **Software & Systems Engineering Intern @ Provix Inc**
 
 </div>
 
